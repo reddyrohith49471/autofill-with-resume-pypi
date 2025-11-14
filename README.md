@@ -5,9 +5,9 @@
 [![Python Versions](https://img.shields.io/pypi/pyversions/connect-resume-extractor.svg)](https://pypi.org/project/connect-resume-extractor/)  
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[![GitHub stars](https://img.shields.io/github/stars/reddyrohith49471/autofill-with-resume-pypi.svg)](https://github.com/reddyrohith49471/autofill-with-resume-pypi/stargazers)  
-[![GitHub forks](https://img.shields.io/github/forks/reddyrohith49471/autofill-with-resume-pypi.svg)](https://github.com/reddyrohith49471/autofill-with-resume-pypi/network)  
-[![GitHub issues](https://img.shields.io/github/issues/reddyrohith49471/autofill-with-resume-pypi.svg)](https://github.com/reddyrohith49471/autofill-with-resume-pypi/issues)
+[![GitHub stars](https://img.shields.io/github/stars/reddyrohith49471/autofill-with-resume-pypi.svg)](https://github.com/reddyrohith49471/connect-resume-extractor/stargazers)  
+[![GitHub forks](https://img.shields.io/github/forks/reddyrohith49471/autofill-with-resume-pypi.svg)](https://github.com/reddyrohith49471/connect-resume-extractor/network)  
+[![GitHub issues](https://img.shields.io/github/issues/reddyrohith49471/autofill-with-resume-pypi.svg)](https://github.com/reddyrohith49471/connect-resume-extractor/issues)
 
 A powerful Python package that extracts **structured resume information** from PDF files with a single function or a simple CLI command.
 
