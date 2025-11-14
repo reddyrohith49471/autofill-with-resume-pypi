@@ -49,10 +49,10 @@ Example Output:
 
     {
         "mobile": "9876543210",
-        "passout_year": 2024,
+        "passout_year": 2027,
         "degree": "B.Tech",
         "branch": "Computer Science and Engineering",
-        "college": "National Institute of Technology Agartala",
+        "college": "Indian Institute of Information Technology Agartala",
         "linkedin": "https://linkedin.com/in/example"
     }
 
