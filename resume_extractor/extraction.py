@@ -14,7 +14,11 @@ def extract_text(file_path: str):
     for page in doc:
         text += page.get_text("text") + "\n"
     return text
-
+    
+def extract_name(text: str):
+    name = text.splitlines()[0]
+    return name
+    
 def extract_mobile_no_from_text(pdf_text: str):
     pattern = re.compile(r'(?:\+?91[\s\-]*)?0?([6-9]\d{9})')
     m = pattern.findall(pdf_text)
@@ -110,6 +114,12 @@ def extract_linkedin_url(urls):
             return u
     return None
 
+def extract_github_url(urls):
+    for u in urls:
+        if "github.com" in u.lower():
+            return u
+    return None
+
 def clean_text(college: str):
     text = college.lower()
     text = re.sub(r'\([^)]*\)', ' ', text)
@@ -130,6 +140,8 @@ def extracting_branch_from_db(branch: str):
     matches = df_branches[df_branches["normalized"].apply(lambda x: cleaned in x)]
     return matches.iloc[0]["original"] if len(matches) else None
 
+
+
 # ------------------ ONE-LINE MAIN FUNCTION ------------------
 
 def extract_resume(file_path: str):
@@ -138,12 +150,14 @@ def extract_resume(file_path: str):
     urls = extracting_urls_from_pdf(file_path)
 
     data = {
+        "name": extract_name(full_text),
         "mobile": extract_mobile_no_from_text(full_text),
         "passout_year": extract_passout_year(edu),
         "degree": extract_degree(edu),
         "branch": extracting_branch_from_db(extract_branch_name(edu)),
         "college": extracting_college_from_db(extract_college_name(edu)),
         "linkedin": extract_linkedin_url(urls),
+        "github": extract_github_url(urls),
     }
 
     return data
